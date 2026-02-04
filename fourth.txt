@@ -1,1 +1,2 @@
-Hello! I just created another file
+Hello! I just created another file. 
+I just made a change to this file.
